@@ -1,0 +1,117 @@
+{
+  "n_rows": 208,
+  "baseline_accuracy": 0.38461538461538464,
+  "comparison": [
+    {
+      "features": "A: solo estilo de juego",
+      "modelo": "LogReg",
+      "accuracy": 0.6105769230769231,
+      "macro_f1": 0.5480159610232797
+    },
+    {
+      "features": "A: solo estilo de juego",
+      "modelo": "RandomForest",
+      "accuracy": 0.5817307692307693,
+      "macro_f1": 0.490666262577532
+    },
+    {
+      "features": "B: estilo + calidad de remate",
+      "modelo": "LogReg",
+      "accuracy": 0.6538461538461539,
+      "macro_f1": 0.597150506789061
+    },
+    {
+      "features": "B: estilo + calidad de remate",
+      "modelo": "RandomForest",
+      "accuracy": 0.6009615384615384,
+      "macro_f1": 0.47950103289369145
+    }
+  ],
+  "best_model": "B: estilo + calidad de remate (LogReg)",
+  "best_accuracy": 0.6538461538461539,
+  "best_macro_f1": 0.597150506789061,
+  "confusion_matrix": [
+    [
+      62,
+      12,
+      6
+    ],
+    [
+      16,
+      13,
+      19
+    ],
+    [
+      8,
+      11,
+      61
+    ]
+  ],
+  "confusion_labels": [
+    "W",
+    "D",
+    "L"
+  ],
+  "top_features": [
+    {
+      "feature": "stat__xg",
+      "D": -0.3765922835058666,
+      "L": -0.9431657332769485,
+      "W": 1.3197580167828147
+    },
+    {
+      "feature": "stat__possession_pct",
+      "D": -0.0854999825592785,
+      "L": -0.910129621560656,
+      "W": 0.9956296041199337
+    },
+    {
+      "feature": "stat__defensive_pressures_direct",
+      "D": 0.11282574927969595,
+      "L": 0.8397230176036883,
+      "W": -0.9525487668833826
+    },
+    {
+      "feature": "phase__out_of_possession__defensive_transition",
+      "D": 0.497112973618089,
+      "L": 0.36464555177119606,
+      "W": -0.8617585253892859
+    },
+    {
+      "feature": "phase__in_possession__build_up_unopposed",
+      "D": 0.2247223464433439,
+      "L": 0.4822190748941873,
+      "W": -0.7069414213375308
+    },
+    {
+      "feature": "phase__in_possession__progression",
+      "D": -0.16735990055668362,
+      "L": 0.6397696643140566,
+      "W": -0.4724097637573743
+    },
+    {
+      "feature": "phase__out_of_possession__mid_press",
+      "D": -0.25821744535756525,
+      "L": 0.4765771330322018,
+      "W": -0.2183596876746354
+    },
+    {
+      "feature": "stat__attempts_on_target",
+      "D": 0.3388135548263661,
+      "L": 0.10870923139020235,
+      "W": -0.44752278621656844
+    },
+    {
+      "feature": "stat__defensive_line_breaks",
+      "D": 0.05232588754743954,
+      "L": -0.43997901185880256,
+      "W": 0.3876531243113621
+    },
+    {
+      "feature": "stat__forced_turnovers",
+      "D": 0.22169924422764234,
+      "L": -0.4145150131570976,
+      "W": 0.19281576892945518
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "archetype_names": {
+    "3": "Porteros",
+    "1": "Progresores creativos",
+    "0": "Motores de alta intensidad",
+    "2": "Perfil posicional / defensivo"
+  },
+  "profile": [
+    {
+      "cluster": 0,
+      "line_breaks_completed_per_match": 5.0,
+      "line_break_completion_pct": 65.7,
+      "through_per_match": 1.9,
+      "around_per_match": 3.0,
+      "over_per_match": 2.6,
+      "pass_per_match": 6.4,
+      "cross_per_match": 0.4,
+      "total_distance_m_per_match": 9132.5,
+      "zone4_m_per_match": 525.7,
+      "zone5_m_per_match": 211.9,
+      "high_speed_runs_z3_per_match": 107.8,
+      "sprints_z4_z5_per_match": 41.2,
+      "top_speed_kmh_max": 33.0,
+      "n_jugadores": 196
+    },
+    {
+      "cluster": 1,
+      "line_breaks_completed_per_match": 11.9,
+      "line_break_completion_pct": 77.9,
+      "through_per_match": 4.0,
+      "around_per_match": 6.8,
+      "over_per_match": 4.6,
+      "pass_per_match": 14.4,
+      "cross_per_match": 0.3,
+      "total_distance_m_per_match": 9371.4,
+      "zone4_m_per_match": 416.0,
+      "zone5_m_per_match": 133.2,
+      "high_speed_runs_z3_per_match": 103.8,
+      "sprints_z4_z5_per_match": 32.1,
+      "top_speed_kmh_max": 32.0,
+      "n_jugadores": 170
+    },
+    {
+      "cluster": 2,
+      "line_breaks_completed_per_match": 3.1,
+      "line_break_completion_pct": 66.0,
+      "through_per_match": 1.2,
+      "around_per_match": 1.8,
+      "over_per_match": 1.5,
+      "pass_per_match": 3.9,
+      "cross_per_match": 0.2,
+      "total_distance_m_per_match": 5446.4,
+      "zone4_m_per_match": 285.4,
+      "zone5_m_per_match": 107.2,
+      "high_speed_runs_z3_per_match": 61.8,
+      "sprints_z4_z5_per_match": 22.7,
+      "top_speed_kmh_max": 32.1,
+      "n_jugadores": 245
+    },
+    {
+      "cluster": 3,
+      "line_breaks_completed_per_match": 5.4,
+      "line_break_completion_pct": 42.2,
+      "through_per_match": 0.9,
+      "around_per_match": 0.7,
+      "over_per_match": 11.3,
+      "pass_per_match": 12.9,
+      "cross_per_match": 0.0,
+      "total_distance_m_per_match": 4893.7,
+      "zone4_m_per_match": 26.9,
+      "zone5_m_per_match": 9.3,
+      "high_speed_runs_z3_per_match": 7.5,
+      "sprints_z4_z5_per_match": 10.1,
+      "top_speed_kmh_max": 23.3,
+      "n_jugadores": 39
+    }
+  ],
+  "pca_explained_variance": 0.6631078075977292
+}

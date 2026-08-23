@@ -1,0 +1,105 @@
+match_no,stage,group,date,kickoff,stadium,home_team,away_team,home_goals_title,away_goals_title,is_knockout,file_name
+1,A,A,2026-06-11,13:00,Mexico City Stadium,Mexico,South Africa,2.0,0.0,False,PMSR-M01 MEX V RSA.pdf
+2,A,A,2026-06-11,20:00,Guadalajara Stadium,Korea Republic,Czechia,2.0,1.0,False,PMSR-M02 KOR V CZE .pdf
+3,B,B,2026-06-12,15:00,Toronto Stadium,Canada,Bosnia and Herzegovina,1.0,1.0,False,PMSR-M03-CAN-V-BIH-V2.pdf
+4,D,D,2026-06-12,18:00,Los Angeles Stadium,USA,Paraguay,4.0,1.0,False,PMSR-M04-USA-V-PAR.pdf
+5,C,C,2026-06-13,21:00,Boston Stadium,Haiti,Scotland,0.0,1.0,False,PMSR-M05-HAI-V-SCO.pdf
+6,D,D,2026-06-13,21:00,,Australia,Türkiye,2.0,0.0,False,PMSR-M06-AUS-V-TUR.pdf
+7,C,C,2026-06-13,18:00,New York/New Jersey Stadium,Brazil,Morocco,1.0,1.0,False,PMSR-M07-BRA-V-MAR POST-V2.pdf
+8,B,B,2026-06-13,12:00,San Francisco Bay Area Stadium,Qatar,Switzerland,1.0,1.0,False,PMSR-M08-QAT-V-SUI.pdf
+9,E,E,2026-06-14,19:00,Philadelphia Stadium,Côte d'Ivoire,Ecuador,1.0,0.0,False,PMSR-M09-CIV-V-ECU.pdf
+10,E,E,2026-06-14,12:00,Houston Stadium,Germany,Curaçao,7.0,1.0,False,PMSR-M10-GER-V-CUW-V2.pdf
+11,F,F,2026-06-14,15:00,Dallas Stadium,Netherlands,Japan,2.0,2.0,False,PMSR-M11-NED-V-JPN.pdf
+12,F,F,2026-06-14,20:00,Monterrey Stadium,Sweden,Tunisia,5.0,1.0,False,PMSR-M12-SWE-V-TUN.pdf
+13,H,H,2026-06-15,18:00,Miami Stadium,Saudi Arabia,Uruguay,1.0,1.0,False,PMSR-M13-KSA-V-URU.pdf
+14,H,H,2026-06-15,12:00,Atlanta Stadium,Spain,Cabo Verde,0.0,0.0,False,PMSR-M14-ESP-V-CPV.pdf
+15,G,G,2026-06-15,18:00,Los Angeles Stadium,IR Iran,New Zealand,2.0,2.0,False,PMSR-M15-IRN-V-NZL.pdf
+16,G,G,2026-06-15,12:00,Seattle Stadium,Belgium,Egypt,1.0,1.0,False,PMSR-M16-BEL-V-EGY.pdf
+17,I,I,2026-06-16,15:00,New York/New Jersey Stadium,France,Senegal,3.0,1.0,False,PMSR-M17-FRA-V-SEN.pdf
+18,I,I,2026-06-16,18:00,Boston Stadium,Iraq,Norway,1.0,4.0,False,PMSR-M18-IRQ-V-NOR.pdf
+19,J,J,2026-06-16,20:00,Kansas City Stadium,Argentina,Algeria,3.0,0.0,False,PMSR-M19-ARG-V-ALG.pdf
+20,J,J,2026-06-16,21:00,San Francisco Bay Area Stadium,Austria,Jordan,3.0,1.0,False,PMSR-M20-AUT-V-JOR.pdf
+21,L,L,2026-06-17,19:00,Toronto Stadium,Ghana,Panama,1.0,0.0,False,PMSR-M21-GHA-V-PAN.pdf
+22,L,L,2026-06-17,15:00,Dallas Stadium,England,Croatia,4.0,2.0,False,PMSR-M22-ENG-V-CRO.pdf
+23,K,K,2026-06-17,12:00,Houston Stadium,Portugal,Congo DR,1.0,1.0,False,PMSR-M23-POR-V-COD.pdf
+24,K,K,2026-06-17,20:00,Mexico City Stadium,Uzbekistan,Colombia,1.0,3.0,False,PMSR-M24-UZB-V-COL.pdf
+25,A,A,2026-06-18,12:00,Atlanta Stadium,Czechia,South Africa,1.0,1.0,False,PMSR-M25-CZE-V-RSA.pdf
+26,B,B,2026-06-18,12:00,Los Angeles Stadium,Switzerland,Bosnia and Herzegovina,4.0,1.0,False,PMSR-M26-SUI-V-BIH.pdf
+27,B,B,2026-06-18,15:00,,Canada,Qatar,6.0,0.0,False,PMSR-M27-CAN-V-QAT.pdf
+28,A,A,2026-06-18,19:00,Guadalajara Stadium,Mexico,Korea Republic,1.0,0.0,False,PMSR-M28-MEX-V-KOR.pdf
+29,C,C,2026-06-19,20:30,Philadelphia Stadium,Brazil,Haiti,3.0,0.0,False,PMSR-M29-BRA-V-HAI.pdf
+30,C,C,2026-06-19,18:00,Boston Stadium,Scotland,Morocco,0.0,1.0,False,PMSR-M30-SCO-V-MAR.pdf
+31,D,D,2026-06-19,20:00,San Francisco Bay Area Stadium,Türkiye,Paraguay,0.0,1.0,False,PMSR-M31-TUR-V-PAR.pdf
+32,D,D,2026-06-19,12:00,Seattle Stadium,USA,Australia,2.0,0.0,False,PMSR-M32-USA-V-AUS.pdf
+33,E,E,2026-06-20,16:00,Toronto Stadium,Germany,Côte d'Ivoire,2.0,1.0,False,PMSR-M33-GER-V-CIV.pdf
+34,E,E,2026-06-20,19:00,Kansas City Stadium,Ecuador,Curaçao,0.0,0.0,False,PMSR-M34-ECU-V-CUW.pdf
+35,F,F,2026-06-20,12:00,Houston Stadium,Netherlands,Sweden,5.0,1.0,False,PMSR-M35-NED-V-SWE.pdf
+36,F,F,2026-06-20,22:00,Monterrey Stadium,Tunisia,Japan,0.0,4.0,False,PMSR-M36-TUN-V-JPN.pdf
+37,H,H,2026-06-21,18:00,Miami Stadium,Uruguay,Cabo Verde,2.0,2.0,False,PMSR-M37-URU-V-CPV.pdf
+38,H,H,2026-06-21,12:00,Atlanta Stadium,Spain,Saudi Arabia,4.0,0.0,False,PMSR-M38-ESP-V-KSA.pdf
+39,G,G,2026-06-21,12:00,Los Angeles Stadium,Belgium,IR Iran,0.0,0.0,False,PMSR-M39-BEL-V-IRN.pdf
+40,G,G,2026-06-21,18:00,BC Place Vancouver,New Zealand,Egypt,1.0,3.0,False,PMSR-M40-NZL-V-EGY.pdf
+41,I,I,2026-06-22,20:00,New York/New Jersey Stadium,Norway,Senegal,3.0,2.0,False,PMSR-M41-NOR-V-SEN.pdf
+42,I,I,2026-06-22,17:00,Philadelphia Stadium,France,Iraq,3.0,0.0,False,PMSR-M42-FRA-V-IRQ.pdf
+43,J,J,2026-06-22,12:00,Dallas Stadium,Argentina,Austria,2.0,0.0,False,PMSR-M43-ARG-V-AUT.pdf
+44,J,J,2026-06-22,20:00,San Francisco Bay Area Stadium,Jordan,Algeria,1.0,2.0,False,PMSR-M44-JOR-V-ALG.pdf
+45,L,L,2026-06-23,16:00,Boston Stadium,England,Ghana,0.0,0.0,False,PMSR-M45-ENG-V-GHA.pdf
+46,L,L,2026-06-23,19:00,Toronto Stadium,Panama,Croatia,0.0,1.0,False,PMSR-M46-PAN-V-CRO.pdf
+47,K,K,2026-06-23,12:00,Houston Stadium,Portugal,Uzbekistan,5.0,0.0,False,PMSR-M47-POR-V-GHA.pdf
+48,K,K,2026-06-23,20:00,Guadalajara Stadium,Colombia,Congo DR,1.0,0.0,False,PMSR-M48-COL-V-COD.pdf
+49,C,C,2026-06-24,18:00,Miami Stadium,Scotland,Brazil,0.0,3.0,False,PMSR-M49-SCO-V-BRA.pdf
+50,C,C,2026-06-24,18:00,Atlanta Stadium,Morocco,Haiti,4.0,2.0,False,PMSR-M50-MAR-V-HAI.pdf
+51,B,B,2026-06-24,12:00,BC Place Vancouver,Switzerland,Canada,2.0,1.0,False,PMSR-M51-SUI-V-CAN.pdf
+52,B,B,2026-06-24,12:00,Seattle Stadium,Bosnia and Herzegovina,Qatar,3.0,1.0,False,PMSR-M52-BIH-V-QAT.pdf
+53,A,A,2026-06-24,19:00,Mexico City Stadium,Czechia,Mexico,0.0,3.0,False,PMSR-M53-CZE-V-MEX.pdf
+54,A,A,2026-06-24,19:00,Monterrey Stadium,South Africa,Korea Republic,1.0,0.0,False,PMSR-M54-RSA-V-KOR.pdf
+55,E,E,2026-06-25,16:00,Philadelphia Stadium,Curaçao,Côte d'Ivoire,0.0,2.0,False,PMSR-M55-CUW-V-CIV.pdf
+56,E,E,2026-06-25,16:00,New York/New Jersey Stadium,Ecuador,Germany,2.0,1.0,False,PMSR-M56-ECU-V-GER.pdf
+57,F,F,2026-06-25,18:00,Dallas Stadium,Japan,Sweden,1.0,1.0,False,PMSR-M57-JPN-V-SWE.pdf
+58,F,F,2026-06-25,18:00,Kansas City Stadium,Tunisia,Netherlands,1.0,3.0,False,PMSR-M58-TUN-V-NED.pdf
+59,D,D,2026-06-25,19:00,Los Angeles Stadium,Türkiye,USA,3.0,2.0,False,PMSR-M59-TUR-v-USA.pdf
+60,D,D,2026-06-25,19:00,San Francisco Bay Area Stadium,Paraguay,Australia,0.0,0.0,False,PMSR-M60-PAR-V-AUS.pdf
+61,I,I,2026-06-26,15:00,Boston Stadium,Norway,France,1.0,4.0,False,PMSR-M61-NOR-V-FRA.pdf
+62,I,I,2026-06-26,15:00,Toronto Stadium,Senegal,Iraq,5.0,0.0,False,PMSR-M62-SEN-V-IRQ.pdf
+63,G,G,2026-06-26,20:00,Seattle Stadium,Egypt,IR Iran,1.0,1.0,False,PMSR-M63-EGY-V-IRN.pdf
+64,G,G,2026-06-26,20:00,BC Place Vancouver,New Zealand,Belgium,1.0,5.0,False,PMSR-M64-NZL-V-BEL.pdf
+65,H,H,2026-06-26,19:00,Houston Stadium,Cabo Verde,Saudi Arabia,0.0,0.0,False,PMSR-M65-CPV-V-KSA.pdf
+66,H,H,2026-06-26,18:00,Guadalajara Stadium,Uruguay,Spain,0.0,1.0,False,PMSR-M66-URU-V-ESP.pdf
+67,L,L,2026-06-27,17:00,New York/New Jersey Stadium,Panama,England,0.0,2.0,False,PMSR-M67-PAN-V-ENG.pdf
+68,L,L,2026-06-27,17:00,Philadelphia Stadium,Croatia,Ghana,2.0,1.0,False,PMSR-M68-CRO-V-GHA.pdf
+69,J,J,2026-06-27,21:00,Kansas City Stadium,Algeria,Austria,3.0,3.0,False,PMSR-M69-ALG-V-AUT.pdf
+70,J,J,2026-06-27,21:00,Dallas Stadium,Jordan,Argentina,1.0,3.0,False,PMSR-M70-JOR-V-ARG.pdf
+71,K,K,2026-06-27,19:30,Miami Stadium,Colombia,Portugal,0.0,0.0,False,PMSR-M71-COL-V-POR.pdf
+72,K,K,2026-06-27,19:30,Atlanta Stadium,Congo DR,Uzbekistan,3.0,1.0,False,PMSR-M72-COD-V-UZB.pdf
+73,Round of 32,R32,2026-06-28,12:00,Los Angeles Stadium,South Africa,Canada,0.0,1.0,True,PMSR-M73-RSA-V-CAN.pdf
+74,Round of 32,Round of 32,2026-06-29,16:30,Boston Stadium,Germany,Paraguay,1.0,1.0,True,PMSR-M74-GER-V-PAR.pdf
+75,Round of 32,Round of 32,2026-06-29,19:00,Monterrey Stadium,Netherlands,Morocco,1.0,1.0,True,PMSR-M75-NED-V-MAR.pdf
+76,Round of 32,Round of 32,2026-06-29,12:00,Houston Stadium,Brazil,Japan,2.0,1.0,True,PMSR-M76-BRA-V-JPN.pdf
+77,Round of 32,Round of 32,2026-06-30,17:00,New York/New Jersey Stadium,France,Sweden,3.0,0.0,True,PMSR-M77-FRA-V-SWE.pdf
+78,Round of 32,Round of 32,2026-06-30,12:00,Dallas Stadium,Côte d'Ivoire,Norway,1.0,2.0,True,PMSR-M78-CIV-V-NOR.pdf
+79,Round of 32,Round of 32,2026-06-30,20:00,Mexico City Stadium,Mexico,Ecuador,2.0,0.0,True,PMSR-M79-MEX-V-ECU.pdf
+80,Round of 32,Round of 32,2026-07-01,12:00,Atlanta Stadium,England,Congo DR,2.0,1.0,True,PMSR-M80-ENG-V-COD.pdf
+81,Round of 32,Round of 32,2026-07-01,17:00,San Francisco Bay Area Stadium,USA,Bosnia and Herzegovina,2.0,0.0,True,PMSR-M81-USA-V-BIH.pdf
+82,Round of 32,Round of 32,2026-07-01,13:00,Seattle Stadium,Belgium,Senegal,3.0,2.0,True,PMSR-M82-BEL-V-SEN.pdf
+83,Round of 32,Round of 32,2026-07-02,19:00,Toronto Stadium,Portugal,Croatia,2.0,1.0,True,PMSR-M83-POR-V-CRO.pdf
+84,Round of 32,Round of 32,2026-07-02,12:00,Los Angeles Stadium,Spain,Austria,3.0,0.0,True,PMSR-M84-ESP-V-AUT.pdf
+85,Round of 32,Round of 32,2026-07-02,20:00,BC Place Vancouver,Switzerland,Algeria,2.0,0.0,True,PMSR-M85-SUI-V-ALG.pdf
+86,Round of 32,Round of 32,2026-07-03,18:00,Miami Stadium,Argentina,Cabo Verde,3.0,2.0,True,PMSR-M86-ARG-V-CPV.pdf
+87,Round of 32,Round of 32,2026-07-03,20:30,Kansas City Stadium,Colombia,Ghana,1.0,0.0,True,PMSR-M87-COL-V-GHA.pdf
+88,Round of 32,Round of 32,2026-07-03,13:00,Dallas Stadium,Australia,Egypt,1.0,1.0,True,PMSR-M88-AUS-V-EGY-V2.pdf
+89,Round of 16,Round of 16,2026-07-04,17:00,Philadelphia Stadium,Paraguay,France,0.0,1.0,True,PMSR-M89-PAR-V-FRA.pdf
+90,Round of 16,Round of 16,2026-07-04,12:00,Houston Stadium,Canada,Morocco,0.0,3.0,True,PMSR-M90-CAN-V-MAR.pdf
+91,Round of 16,Round of 16,2026-07-05,16:00,New York/New Jersey Stadium,Brazil,Norway,1.0,2.0,True,PMSR-M91-BRA-V-NOR.pdf
+92,Round of 16,Round of 16,2026-07-05,19:00,Mexico City Stadium,Mexico,England,2.0,3.0,True,PMSR-M92-MEX-V-ENG.pdf
+93,Round of 16,Round of 16,2026-07-06,14:00,Dallas Stadium,Portugal,Spain,0.0,1.0,True,PMSR-M93-POR-V-ESP.pdf
+94,Round of 16,Round of 16,2026-07-06,17:00,Seattle Stadium,USA,Belgium,1.0,4.0,True,PMSR-M94-USA-V-BEL.pdf
+95,Round of 16,Round of 16,2026-07-07,12:00,Atlanta Stadium,Argentina,Egypt,3.0,2.0,True,PMSR-M95-ARG-V-EGY.pdf
+96,Round of 16,Round of 16,2026-07-07,13:00,BC Place Vancouver,Switzerland,Colombia,0.0,0.0,True,PMSR-M96-SUI-V-COL.pdf
+97,Quarter-final,Quarter-final,2026-07-09,16:00,Boston Stadium,France,Morocco,2.0,0.0,True,PMSR-M97-FRA-V-MAR.pdf
+98,Quarter-final,Quarter-final,2026-07-10,12:00,Los Angeles Stadium,Spain,Belgium,2.0,1.0,True,PMSR-M98-ESP-V-BEL-ALT.pdf
+99,Quarter-final,Quarter-final,2026-07-11,17:00,Miami Stadium,Norway,England,1.0,2.0,True,PMSR-M99-NOR-V-ENG.pdf
+100,Quarter-final,Quarter-final,2026-07-11,20:00,Kansas City Stadium,Argentina,Switzerland,3.0,1.0,True,PMSR-M100-ARG-V-SUI.pdf
+101,Semi-final,Semi-final,2026-07-14,14:00,Dallas Stadium,France,Spain,0.0,2.0,True,PMSR-M101-FRA-V-ESP.pdf
+102,Semi-final,Semi-final,2026-07-15,15:00,Atlanta Stadium,England,Argentina,1.0,2.0,True,PMSR-M102-ENG-V-ARG.pdf
+103,Bronze final,Bronze final,2026-07-18,17:00,Miami Stadium,France,England,4.0,6.0,True,PMSR-M103-FRA-V-ENG.pdf
+104,Final,Final,2026-07-19,15:00,New York/New Jersey Stadium,Spain,Argentina,1.0,0.0,True,PMSR-M104-ESP-V-ARG.pdf
